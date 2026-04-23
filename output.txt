@@ -1,0 +1,39 @@
+=== After Operation ===
+Insert 10
+Level 0: [10 ] 
+-------------------
+=== After Operation ===
+Insert 20
+Level 0: [10 20 ] 
+-------------------
+=== After Operation ===
+Insert 5
+Level 0: [5 10 20 ] 
+-------------------
+=== After Operation ===
+Delete 10
+Level 0: [5 20 ] 
+-------------------
+=== After Operation ===
+Search 20: Found
+Level 0: [5 20 ] 
+-------------------
+=== After Operation ===
+Insert 6
+Level 0: [5 6 20 ] 
+-------------------
+=== After Operation ===
+Insert 12
+Level 0: [6 ] 
+Level 1: [5 ] [12 20 ] 
+-------------------
+
+Total splits = 1
+
+=== Reverse Reconstruction ===
+Level 0: [6 ] 
+Level 1: [5 ] [10 12 20 ] 
+
+=== Restored Tree ===
+Level 0: [6 ] 
+Level 1: [5 ] [10 12 20 ] 

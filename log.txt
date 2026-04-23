@@ -1,0 +1,29 @@
+After I 10
+Level 0: [10 ] 
+Splits: 0
+-------------------
+After I 20
+Level 0: [10 20 ] 
+Splits: 0
+-------------------
+After I 5
+Level 0: [5 10 20 ] 
+Splits: 0
+-------------------
+After D 10
+Level 0: [5 20 ] 
+Splits: 0
+-------------------
+After S 20
+Level 0: [5 20 ] 
+Splits: 0
+-------------------
+After I 6
+Level 0: [5 6 20 ] 
+Splits: 0
+-------------------
+After I 12
+Level 0: [6 ] 
+Level 1: [5 ] [12 20 ] 
+Splits: 1
+-------------------
