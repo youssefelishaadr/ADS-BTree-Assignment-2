@@ -1,30 +1,29 @@
-\# ADS-Assignment-2-
+# ADS-Assignment-2-
 
 
 
-\## Part 7: Edge Cases
+## Part 7: Edge Cases
 
-\# Case 1: 10 10 10 10
+# Case 1: 10 10 10 10
 
 
-
-\# What happens?
+# What happens?
 
 Only the first value (10) is inserted into the tree. All subsequent duplicate values are ignored because the program checks if the key already exists before inserting.
 
 
 
-\# Is the tree still balanced?
+# Is the tree still balanced?
 
 Yes, the tree remains perfectly balanced. Since duplicates are not inserted, no extra nodes are created and no unnecessary splits occur.
 
 
 
-\# Case 2: 10 20 30 40
+# Case 2: 10 20 30 40
 
 
 
-\# What happens when inserting into a full root?
+# What happens when inserting into a full root?
 
 When inserting values in this order:
 
@@ -46,9 +45,9 @@ This ensures that the tree remains balanced.
 
 
 
-\## Part 10: Concept Questions
+## Part 10: Concept Questions
 
-\# 1. Why is a 2-3-4 Tree a special case of B-Tree?
+# 1. Why is a 2-3-4 Tree a special case of B-Tree?
 
 
 
@@ -56,7 +55,7 @@ A 2-3-4 Tree is a special case of a B-Tree of order 4, meaning each node can con
 
 
 
-\# 2. Maximum number of children?
+# 2. Maximum number of children?
 
 
 
@@ -64,7 +63,7 @@ The maximum number of children in a 2-3-4 Tree is 4.
 
 
 
-\# 3. Explain split operation
+# 3. Explain split operation
 
 
 
@@ -82,7 +81,7 @@ This operation maintains balance in the tree.
 
 
 
-\# 4. Complexity of insertion?
+# 4. Complexity of insertion?
 
 
 
@@ -90,9 +89,9 @@ The time complexity of insertion in a 2-3-4 Tree is O(log n) because the tree re
 
 
 
-\## README Questions
+## README Questions
 
-\# 1. Why is saving only keys not enough?
+# 1. Why is saving only keys not enough?
 
 
 
@@ -100,7 +99,7 @@ Saving only the keys is not enough because the structure of the tree (parent-chi
 
 
 
-\# 2. How do you distinguish node types in serialization?
+# 2. How do you distinguish node types in serialization?
 
 
 
@@ -118,7 +117,7 @@ This allows the program to correctly rebuild the tree structure during restorati
 
 
 
-\# Extra Challenge Analysis
+# Extra Challenge Analysis
 
 
 
