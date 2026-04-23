@@ -2,10 +2,10 @@
 #include <fstream>
 using namespace std;
 
-/* ================= GLOBAL ================= */
+// GLOBAL
 int GLOBAL_SPLITS = 0;
 
-/* ================= NODE ================= */
+//NODE 
 
 class BTreeNode {
 public:
@@ -117,7 +117,7 @@ public:
         }
     }
 
-    /* DELETE HELPERS */
+ //DELETE HELPERS
     int findKey(int k) {
         int idx = 0;
         while (idx < n && keys[idx] < k) idx++;
@@ -135,7 +135,7 @@ public:
     void merge(int idx);
 };
 
-/* ================= DELETE ================= */
+// DELETE
 
 void BTreeNode::remove(int k) {
     int idx = findKey(k);
@@ -283,7 +283,7 @@ void BTreeNode::merge(int idx) {
     delete sib;
 }
 
-/* ================= TREE ================= */
+//TREE 
 
 class BTree {
 public:
@@ -398,7 +398,7 @@ public:
     }
 };
 
-/* ================= MAIN ================= */
+// MAIN
 
 int main() {
     BTree tree(2);
